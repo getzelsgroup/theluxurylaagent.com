@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://theluxurylaagent.com/sitemap.xml

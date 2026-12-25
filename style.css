@@ -1,0 +1,37 @@
+:root{--bg:#fdfbf9;--ink:#3b1f27;--mute:#77646a;--line:#e9e2df;--accent:#4f9c86}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Helvetica Neue",Helvetica,Arial,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:32px 20px 56px}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;border-bottom:1px solid var(--line)}
+nav a{color:var(--mute);text-decoration:none;padding:8px 0;border-bottom:2px solid transparent}
+nav a[aria-current]{color:var(--ink);font-weight:600;border-bottom-color:var(--accent)}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:400;line-height:1.2}
+h1{font-size:clamp(30px,5vw,40px);margin:40px 0 16px}
+h2{font-size:24px;margin:0 0 16px}
+h3{font-size:19px;margin:28px 0 8px}
+p{max-width:40em;margin:0 0 16px}
+.fact,.kicker,.caption,footer{color:var(--mute)}
+.kicker{margin:0 0 4px}
+.caption{font-size:13px;margin-top:8px}
+section{margin-top:56px}
+img{display:block;width:100%;height:auto;border-radius:10px;margin-top:40px}
+ul,ol{max-width:44em;padding-left:22px}
+li{margin:0 0 8px}
+ul.rows{list-style:none;padding:0;max-width:none}
+.rows li{display:flex;gap:16px;padding:16px 0;margin:0;border-bottom:1px solid var(--line)}
+.rows li:last-child{border-bottom:0}
+.n{color:var(--mute);min-width:24px}
+.b{flex:1;display:flex;flex-direction:column}
+.b span{color:var(--mute);max-width:40em}
+.v{color:var(--mute);font-weight:600;white-space:nowrap}
+.v.on{color:var(--accent)}
+a{color:var(--ink)}
+.btn{display:inline-block;margin-top:8px;padding:9px 18px;border:1px solid var(--line);border-radius:6px;background:#fff;text-decoration:none}
+aside{background:#f5efec;border-radius:10px;padding:18px 20px;margin:16px 0}
+aside p{margin:6px 0 0}
+dl div{display:flex;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--mute);min-width:90px}
+dd{margin:0}
+.key{font-family:"Iowan Old Style",Palatino,Georgia,serif;font-size:21px}
+footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+footer p{margin:0}
